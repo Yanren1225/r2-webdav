@@ -1,0 +1,7 @@
+name = "r2-webdav"
+main = "src/index.ts"
+compatibility_date = "2026-04-30"
+
+[[r2_buckets]]
+binding = "BUCKET"
+bucket_name = "webdav"
